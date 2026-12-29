@@ -1,0 +1,22 @@
+{
+  "name": "Uruguay · Cattle slaughter",
+  "hosts": [
+    "www.inac.uy"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "uy_cattle_slaughter",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "UY_CATTLE_SLAUGHTER.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
